@@ -33,6 +33,7 @@ Collection of resources and tools for ML engineering or research development
 ## Deploying ML-powered apps
 - [Streamlit](https://streamlit.io/)
 - [Gradio](https://gradio.app/)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## MLOps
 - [Chip Huyenn's MLOps discord](https://discord.com/invite/Mw77HPrgjF)
